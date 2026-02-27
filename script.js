@@ -227,7 +227,7 @@ async function getUserContent(userId) {
 }
 
 document.getElementById('sequentialBtn').addEventListener('click', async () => {
-  const results = document.getElementById('Results');
+  const results = document.getElementById('results');
   results.innerHTML = "Fetching sequentially...";
   const data = await fetchDataSequentially(1);
   displayResults(data, results);
@@ -235,7 +235,7 @@ document.getElementById('sequentialBtn').addEventListener('click', async () => {
  
 document.getElementById('parallelBtn').addEventListener('click', async () => {
   // TODO: Call fetchDataInParallel
-  const results = document.getElementById('Results');
+  const results = document.getElementById('results');
   // TODO: Display results in the output div
   results.innerHTML = "Fetching in parallel...";
   const data = await fetchDataInParallel(1);
@@ -288,4 +288,5 @@ function displayResults(data, container) {
 
     container.appendChild(postHTML);
   });
+
 }
